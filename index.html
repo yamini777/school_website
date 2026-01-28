@@ -20,7 +20,7 @@
   <nav>
     <a href="index.html" class="active">Home</a>
     <a href="#about">About</a>
-    <a href="#activities">Activities</a>
+    <a href="activities.html">Activities</a>
     <a href="#gallery">Gallery</a>
     <a href="contact.html">Contact</a>
   </nav>
@@ -34,23 +34,69 @@
     <a href="contact.html" class="hero-btn">CONTACT US</a>
   </div>
 </section>
+<!-- IMAGE SLIDER -->
+<section class="image-slider">
+
+  <div class="slider">
+    <img src="images/img1.png" class="img-slide active">
+    <img src="images/img2.png" class="img-slide">
+    <img src="images/img3.png" class="img-slide">
+  </div>
+
+  <button class="nav prev" onclick="prevSlide()">❮</button>
+  <button class="nav next" onclick="nextSlide()">❯</button>
+
+</section>
+
 
 <!-- COLOR CARDS -->
 <section class="cards">
+
+  <!-- ACHIEVEMENTS SLIDER -->
   <div class="card red">
+    <div class="card-icon">🏆</div>
+
     <h3>Achievements</h3>
-    <p>Best School Award – Clean & Hygienic Environment</p>
+
+    <div class="vertical-slider">
+      <div class="text-slide">🏅 Best School Award 2022</div>
+      <div class="text-slide">🧼 Clean & Hygienic Campus</div>
+      <div class="text-slide">🎓 100% Parent Satisfaction</div>
+    </div>
   </div>
 
+  <!-- PARENTS REVIEW SLIDER -->
   <div class="card yellow">
+    <div class="card-icon">👨‍👩‍👧‍👦</div>
+
     <h3>Parents Corner</h3>
-    <p>Dedicated staff focusing on all-round development.</p>
+
+    <div class="review-slider">
+      <p class="review active">
+        “Amazing staff and caring teachers.”
+        <br><strong>- Balwinder Singh</strong>
+      </p>
+
+      <p class="review">
+        “My child loves coming to school every day.”
+        <br><strong>- Neha Sharma</strong>
+      </p>
+
+      <p class="review">
+        “Best preschool environment in Mohali.”
+        <br><strong>- Aman Verma</strong>
+      </p>
+    </div>
   </div>
 
+  <!-- MEMORABLE MOMENTS -->
   <div class="card teal">
+    <div class="card-icon">📸</div>
+
     <h3>Memorable Moments</h3>
-    <a href="#">Watch Video</a>
+    <a href="#" class="video-link">▶ Watch Our Journey</a>
   </div>
+
 </section>
 
 <!-- ABOUT -->
@@ -59,7 +105,7 @@
   <div class="about-text">
     <h2>About Us</h2>
     <p>
-      Paragon Kids provides a fun, safe and supportive learning
+      Playway Kids provides a fun, safe and supportive learning
       environment for young minds to grow.
     </p>
     <ul>
@@ -68,6 +114,37 @@
       <li>✔ Core skill focus</li>
     </ul>
   </div>
+</section>
+<section class="activities-preview">
+  <h2>Our Activities</h2>
+  <p>Learning through fun, creativity and exploration</p>
+
+  <div class="activity-boxes">
+    <div class="activity">🎨 Art & Craft</div>
+    <div class="activity">🎶 Music & Dance</div>
+    <div class="activity">🏃 Sports & Yoga</div>
+    <div class="activity">📚 Story Time</div>
+  </div>
+
+  <a href="activities.html" class="view-more">View All Activities →</a>
+</section>
+<section class="why-us">
+  <h2>Why Choose Paragon Kids?</h2>
+
+  <div class="why-grid">
+    <div>🛡️ Safe & Secure Campus</div>
+    <div>👩‍🏫 Experienced Teachers</div>
+    <div>🧠 Skill-Based Learning</div>
+    <div>🎯 Individual Attention</div>
+    <div>🌈 Child-Friendly Environment</div>
+    <div>🏆 Award-Winning School</div>
+  </div>
+</section>
+
+<section class="admission">
+  <h2>Admissions Open</h2>
+  <p>Give your child the best start to their learning journey</p>
+  <a href="contact.html" class="admission-btn">Apply Now</a>
 </section>
 
 <!-- FOOTER -->
